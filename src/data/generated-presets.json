@@ -5198,5 +5198,245 @@
       ]
     },
     "updatedAt": "2026-12-01T20:04:07.339Z"
+  },
+  {
+    "calculator": "concrete-slab",
+    "calculatorSlug": "concrete-slab-rebar-calculator",
+    "cluster": "concrete-masonry",
+    "slug": "generated-20x12-slab-5-inch",
+    "h1": "20 by 12 ft slab at 5 inches",
+    "metaTitle": "Residential Slab Design Calculator | IRC R506 Compliance",
+    "metaDescription": "Calculate the specifications for a residential slab measuring 20 ft by 12 ft at 5 in thick with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards.",
+    "summary": "Calculate the specifications for a residential slab measuring 20 ft by 12 ft at 5 in thick with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards.",
+    "engineeringNotesHtml": "<p>This calculator is designed to assist in estimating the specifications for a residential concrete slab. The slab dimensions are 20 ft by 12 ft with a thickness of 5 inches, reinforced with #4 rebar spaced at 18 inches on center.</p><p>Please note that soil design considerations are excluded from this calculation. It is essential to consult a qualified engineer for soil analysis and other site-specific factors.</p>",
+    "codeReference": "IRC R506",
+    "faqs": [
+      {
+        "question": "What is the purpose of using #4 bars in the slab?",
+        "answer": "The #4 bars provide reinforcement to the concrete slab, helping to control cracking and improve structural integrity."
+      },
+      {
+        "question": "What does IRC R506 cover?",
+        "answer": "IRC R506 provides guidelines for the design and construction of concrete slabs on grade, including requirements for reinforcement, thickness, and curing."
+      },
+      {
+        "question": "Why is soil design excluded from this calculation?",
+        "answer": "Soil design is site-specific and requires a geotechnical analysis to determine the appropriate foundation design based on soil conditions."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "lengthFt": 20,
+      "widthFt": 12,
+      "thicknessIn": 5,
+      "thickenedEdge": false,
+      "footingWidthIn": 12,
+      "footingDepthIn": 12,
+      "rebarSize": "4",
+      "spacingIn": 18,
+      "psi": 4000,
+      "waste": 0.1,
+      "readyMixPerYd3": 165,
+      "bag80Price": 6.75,
+      "bag60Price": 5.4
+    },
+    "comparison": {
+      "kind": "thickness",
+      "inches": [
+        4,
+        5,
+        6
+      ]
+    },
+    "updatedAt": "2026-12-04T13:45:11.921Z"
+  },
+  {
+    "calculator": "wire-size",
+    "calculatorSlug": "wire-size-voltage-drop-calculator",
+    "cluster": "electrical-solar",
+    "slug": "generated-60a-100ft-copper-voltage-drop",
+    "h1": "60 amp copper run at 100 feet",
+    "metaTitle": "Understanding 3% NEC Informational Note for 240V Copper Branch Circuits",
+    "metaDescription": "Learn about the 3% NEC informational note for 240V copper branch circuits at 60A over 100 ft. Understand derating exclusions and ensure compliance with electrical codes.",
+    "summary": "Learn about the 3% NEC informational note for 240V copper branch circuits at 60A over 100 ft. Understand derating exclusions and ensure compliance with electrical codes.",
+    "engineeringNotesHtml": "<p>The National Electrical Code (NEC) provides guidelines for electrical installations to ensure safety and efficiency. When dealing with a 240V copper branch circuit rated at 60A over a distance of 100 feet, it is crucial to consider voltage drop. The NEC includes an informational note stating that a voltage drop of 3% is generally acceptable for branch circuits. This means that the voltage at the load should not drop more than 3% from the source voltage to ensure optimal performance.</p><p>It is important to note that derating for temperature or other factors is excluded when calculating this voltage drop, meaning that the conductors should be sized appropriately to account for the distance and load without additional adjustments for environmental conditions.</p>",
+    "codeReference": "National Electrical Code (NEC)",
+    "faqs": [
+      {
+        "question": "What is the significance of the 3% voltage drop rule in the NEC?",
+        "answer": "The 3% voltage drop rule helps ensure that electrical devices receive adequate voltage for optimal performance. Exceeding this drop can lead to inefficiencies and potential equipment damage."
+      },
+      {
+        "question": "Why is derating excluded when calculating voltage drop?",
+        "answer": "Derating is excluded to simplify the calculation of voltage drop, allowing for a straightforward assessment of conductor sizing based solely on the load and distance."
+      },
+      {
+        "question": "How do I calculate voltage drop for my circuit?",
+        "answer": "To calculate voltage drop, you can use the formula: Voltage Drop (V) = (2 * Length of Circuit (ft) * Current (A) * Resistance of Conductor (Ω/ft)). Ensure you use the appropriate resistance value for copper conductors."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "system": "1ph-240",
+      "material": "copper",
+      "amps": 60,
+      "distanceFt": 100,
+      "maxDropPct": 3,
+      "conduit": "EMT",
+      "continuous": true,
+      "loadLabel": "Branch circuit"
+    },
+    "comparison": {
+      "kind": "distance",
+      "feet": [
+        100,
+        125
+      ]
+    },
+    "updatedAt": "2026-12-04T13:45:12.552Z"
+  },
+  {
+    "calculator": "roof-pitch",
+    "calculatorSlug": "roof-pitch-rafter-calculator",
+    "cluster": "framing-roofing",
+    "slug": "generated-4-12-gable-28ft-span",
+    "h1": "4/12 gable rafter on a 28 ft span",
+    "metaTitle": "Understanding Gable Roof Design: 4/12 Pitch on 28 ft Span",
+    "metaDescription": "Learn about gable roof construction with a 4/12 pitch on a 28 ft span. Understand key concepts like multiplier, plumb cut, and snow load considerations.",
+    "summary": "Learn about gable roof construction with a 4/12 pitch on a 28 ft span. Understand key concepts like multiplier, plumb cut, and snow load considerations.",
+    "engineeringNotesHtml": "<p>A gable roof with a 4/12 pitch indicates that for every 12 horizontal units, the roof rises 4 vertical units. This slope is essential for effective water drainage and aesthetic appeal. The multiplier is used to calculate the total area of the roof based on the span and pitch, helping determine material needs.</p><p>The plumb cut refers to the angle cut at the top of the rafters, which must match the roof pitch to ensure a proper fit at the peak of the roof. It's crucial for structural integrity and alignment.</p>",
+    "codeReference": "Refer to local building codes for specific requirements regarding roof design and snow load considerations, as these can vary significantly by region.",
+    "faqs": [
+      {
+        "question": "What is a multiplier in roof design?",
+        "answer": "The multiplier is a factor used to calculate the total area of the roof based on its pitch and span. It helps in estimating the amount of materials needed for construction."
+      },
+      {
+        "question": "What is a plumb cut?",
+        "answer": "A plumb cut is the angle cut at the top of the rafters that allows them to fit together at the peak of the roof. It is critical for ensuring that the rafters align properly and provide structural support."
+      },
+      {
+        "question": "Why is snow load not sized in this explanation?",
+        "answer": "Snow load considerations can vary widely based on geographic location and specific building codes. It is essential to consult local regulations and possibly a structural engineer for accurate snow load calculations."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "spanFt": 28,
+      "lengthFt": 28,
+      "pitchRise": 4,
+      "overhangFt": 1,
+      "ridgeIn": 1.5,
+      "style": "gable"
+    },
+    "comparison": {
+      "kind": "pitch",
+      "risePer12": [
+        4,
+        6
+      ]
+    },
+    "updatedAt": "2026-12-04T13:45:12.768Z"
+  },
+  {
+    "calculator": "container-pallet",
+    "calculatorSlug": "container-pallet-weight-calculator",
+    "cluster": "freight-logistics",
+    "slug": "generated-53ft-uk-single-load",
+    "h1": "53ft uk pallet load",
+    "metaTitle": "53ft Container Specifications & Dimensional Weight Calculations",
+    "metaDescription": "Understand the specifications of a 53ft container, including floor slots, dimensional weight, and payload limits for UK pallets. Learn how to optimize your shipping logistics.",
+    "summary": "Understand the specifications of a 53ft container, including floor slots, dimensional weight, and payload limits for UK pallets. Learn how to optimize your shipping logistics.",
+    "engineeringNotesHtml": "<p>The 53ft container is designed for optimal space utilization, featuring specific floor slots that accommodate various pallet configurations. With a dimensional weight of 167 kg per cubic meter, it's crucial to calculate the effective weight for shipping costs accurately.</p><p>Keep in mind that the payload limit is a planning figure and may vary based on the specific contents and distribution of weight within the container.</p>",
+    "codeReference": "Refer to the International Maritime Organization (IMO) guidelines for container weight and safety standards.",
+    "faqs": [
+      {
+        "question": "What are floor slots in a 53ft container?",
+        "answer": "Floor slots are designated areas within the container that help secure and stabilize cargo, particularly when using pallets. They ensure that cargo remains in place during transit."
+      },
+      {
+        "question": "What does a dimensional weight of 167 kg per cubic meter mean?",
+        "answer": "Dimensional weight is a pricing technique used by shipping companies that considers the volume of the cargo. A dimensional weight of 167 kg per cubic meter means that for every cubic meter of space occupied, the weight is calculated as 167 kg for shipping costs."
+      },
+      {
+        "question": "Is the payload limit of a 53ft container fixed?",
+        "answer": "No, the payload limit is a planning figure and can vary based on the type of cargo, its distribution, and other factors. Always check with your shipping provider for specific limits."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "container": "53ft",
+      "pallet": "uk",
+      "customPalletLengthIn": 48,
+      "customPalletWidthIn": 40,
+      "boxLengthIn": 16,
+      "boxWidthIn": 12,
+      "boxHeightIn": 12,
+      "boxWeightLb": 30,
+      "stackable": false,
+      "rateBasis": "cbm",
+      "rateUsd": 85
+    },
+    "comparison": {
+      "kind": "container",
+      "ids": [
+        "20ft",
+        "40ft",
+        "40hc",
+        "53ft"
+      ]
+    },
+    "updatedAt": "2026-12-04T13:45:21.635Z"
+  },
+  {
+    "calculator": "concrete-slab",
+    "calculatorSlug": "concrete-slab-rebar-calculator",
+    "cluster": "concrete-masonry",
+    "slug": "generated-20x12-slab-6-inch",
+    "h1": "20 by 12 ft slab at 6 inches",
+    "metaTitle": "Residential Slab Design Calculator - IRC R506 Compliance",
+    "metaDescription": "Calculate the specifications for a 20 ft by 12 ft residential slab at 6 in thickness with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards.",
+    "summary": "Calculate the specifications for a 20 ft by 12 ft residential slab at 6 in thickness with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards.",
+    "engineeringNotesHtml": "<p>This residential slab design features dimensions of 20 feet by 12 feet and a thickness of 6 inches, reinforced with #4 rebar spaced at 18 inches. It is essential to ensure that the slab meets the requirements outlined in the International Residential Code (IRC) R506 for concrete slabs.</p><p>Note that soil design considerations are excluded from this calculation. Proper soil assessment is crucial for the overall integrity and performance of the slab.</p>",
+    "codeReference": "IRC R506",
+    "faqs": [
+      {
+        "question": "What is the significance of IRC R506?",
+        "answer": "IRC R506 provides guidelines for the design and construction of concrete slabs in residential buildings, ensuring safety and structural integrity."
+      },
+      {
+        "question": "What does the reinforcement with #4 bars mean?",
+        "answer": "#4 bars refer to rebar that is 1/2 inch in diameter, which is commonly used for reinforcing concrete slabs to enhance their strength and durability."
+      },
+      {
+        "question": "Why is soil design excluded from this calculation?",
+        "answer": "Soil design is excluded because it requires a separate analysis of soil conditions and load-bearing capacity, which is critical for the overall performance of the slab."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "lengthFt": 20,
+      "widthFt": 12,
+      "thicknessIn": 6,
+      "thickenedEdge": true,
+      "footingWidthIn": 12,
+      "footingDepthIn": 12,
+      "rebarSize": "4",
+      "spacingIn": 18,
+      "psi": 4000,
+      "waste": 0.1,
+      "readyMixPerYd3": 165,
+      "bag80Price": 6.75,
+      "bag60Price": 5.4
+    },
+    "comparison": {
+      "kind": "thickness",
+      "inches": [
+        4,
+        5,
+        6
+      ]
+    },
+    "updatedAt": "2026-12-04T13:45:20.090Z"
   }
 ]

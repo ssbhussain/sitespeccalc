@@ -5933,5 +5933,240 @@
       ]
     },
     "updatedAt": "2026-12-11T18:49:00.215Z"
+  },
+  {
+    "calculator": "concrete-slab",
+    "calculatorSlug": "concrete-slab-rebar-calculator",
+    "cluster": "concrete-masonry",
+    "slug": "generated-20x14-slab-8-inch",
+    "h1": "20 by 14 ft slab at 8 inches",
+    "metaTitle": "Residential Slab Design Calculator - IRC R506 Compliance",
+    "metaDescription": "Calculate the specifications for a 20 ft by 14 ft residential slab at 8 in thickness with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards.",
+    "summary": "Calculate the specifications for a 20 ft by 14 ft residential slab at 8 in thickness with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards.",
+    "engineeringNotesHtml": "<p>This calculator provides specifications for a residential slab measuring 20 ft by 14 ft with a thickness of 8 inches. The design incorporates #4 reinforcement bars spaced 18 inches apart. Please note that soil design considerations are excluded from this calculation.</p><p>For compliance, refer to the International Residential Code (IRC) R506, which outlines the requirements for concrete slabs in residential construction.</p>",
+    "codeReference": "IRC R506",
+    "faqs": [
+      {
+        "question": "What is the purpose of reinforcement bars in a concrete slab?",
+        "answer": "Reinforcement bars, or rebar, are used in concrete slabs to enhance tensile strength and prevent cracking due to shrinkage and temperature changes."
+      },
+      {
+        "question": "Why is soil design excluded from this calculator?",
+        "answer": "Soil design is a complex aspect that depends on various factors such as soil type, load-bearing capacity, and moisture content, which are not covered in this calculator."
+      },
+      {
+        "question": "What does IRC R506 cover?",
+        "answer": "IRC R506 provides guidelines for the design and construction of concrete slabs in residential buildings, including requirements for thickness, reinforcement, and curing."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "lengthFt": 20,
+      "widthFt": 14,
+      "thicknessIn": 8,
+      "thickenedEdge": true,
+      "footingWidthIn": 12,
+      "footingDepthIn": 12,
+      "rebarSize": "4",
+      "spacingIn": 18,
+      "psi": 4000,
+      "waste": 0.1,
+      "readyMixPerYd3": 165,
+      "bag80Price": 6.75,
+      "bag60Price": 5.4
+    },
+    "comparison": {
+      "kind": "thickness",
+      "inches": [
+        4,
+        5,
+        6
+      ]
+    },
+    "updatedAt": "2026-12-15T22:19:43.762Z"
+  },
+  {
+    "calculator": "wire-size",
+    "calculatorSlug": "wire-size-voltage-drop-calculator",
+    "cluster": "electrical-solar",
+    "slug": "generated-100a-80ft-copper-voltage-drop",
+    "h1": "100 amp copper run at 80 feet",
+    "metaTitle": "Understanding 3% Voltage Drop for 240V Copper Branch Circuits",
+    "metaDescription": "Learn about the 3% voltage drop guideline from the NEC for 240V copper branch circuits at 100A over 80 ft. Understand why derating is excluded in this context.",
+    "summary": "Learn about the 3% voltage drop guideline from the NEC for 240V copper branch circuits at 100A over 80 ft. Understand why derating is excluded in this context.",
+    "engineeringNotesHtml": "<p>The National Electrical Code (NEC) provides guidelines to ensure that electrical systems operate efficiently and safely. One such guideline is the 3% voltage drop rule for branch circuits, which suggests that the voltage drop should not exceed 3% for feeders and branch circuits. This is particularly important for maintaining the performance of electrical equipment and ensuring energy efficiency.</p><p>In the case of a 240V copper branch circuit at 100A over a distance of 80 feet, the 3% voltage drop would equate to a maximum allowable voltage drop of 7.2 volts. It is important to note that derating factors, which may apply to other scenarios, are excluded when calculating voltage drop for this specific application.</p>",
+    "codeReference": "Refer to NEC Article 210 for branch circuits and Article 215 for feeders regarding voltage drop considerations.",
+    "faqs": [
+      {
+        "question": "What is the significance of the 3% voltage drop rule?",
+        "answer": "The 3% voltage drop rule is significant because it helps ensure that electrical devices receive sufficient voltage for optimal performance, reducing the risk of overheating and inefficiency."
+      },
+      {
+        "question": "Why is derating excluded when calculating voltage drop?",
+        "answer": "Derating is excluded in voltage drop calculations to provide a straightforward approach to ensuring that the circuit operates within acceptable limits without complicating the assessment with additional factors."
+      },
+      {
+        "question": "How do I calculate the voltage drop for my circuit?",
+        "answer": "To calculate voltage drop, you can use the formula: Voltage Drop (V) = (2 × Length of Circuit (ft) × Current (A) × Resistivity of Conductor (Ω/ft)). For copper conductors, the resistivity is typically around 0.00168 Ω/ft."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "system": "1ph-240",
+      "material": "copper",
+      "amps": 100,
+      "distanceFt": 80,
+      "maxDropPct": 3,
+      "conduit": "EMT",
+      "continuous": true,
+      "loadLabel": "Branch circuit"
+    },
+    "comparison": {
+      "kind": "distance",
+      "feet": [
+        80,
+        105
+      ]
+    },
+    "updatedAt": "2026-12-15T22:19:46.193Z"
+  },
+  {
+    "calculator": "roof-pitch",
+    "calculatorSlug": "roof-pitch-rafter-calculator",
+    "cluster": "framing-roofing",
+    "slug": "generated-7-12-gable-28ft-span",
+    "h1": "7/12 gable rafter on a 28 ft span",
+    "metaTitle": "Understanding Gable Roof Design: 7/12 Pitch on a 28 ft Span",
+    "metaDescription": "Learn about the key components of gable roof design, including pitch multiplier, plumb cuts, and considerations for snow load. Essential insights for construction projects.",
+    "summary": "Learn about the key components of gable roof design, including pitch multiplier, plumb cuts, and considerations for snow load. Essential insights for construction projects.",
+    "engineeringNotesHtml": "<p>A gable roof with a 7/12 pitch indicates that for every 12 horizontal units, the roof rises 7 vertical units. This pitch is crucial for determining the roof's slope and overall aesthetics. The multiplier for a 7/12 pitch can be calculated to find the rise over the span, which helps in framing and material estimation.</p><p>The plumb cut refers to the angle cut at the top of the rafters, which must match the roof's pitch to ensure a proper fit against the ridge board. It's essential for structural integrity and alignment. Additionally, while snow load considerations are critical for roof design, this specific design does not include sizing for snow load, which should be assessed based on local building codes and environmental factors.</p>",
+    "codeReference": "Consult local building codes for specific requirements related to roof design and snow load considerations.",
+    "faqs": [
+      {
+        "question": "What does a 7/12 pitch mean?",
+        "answer": "A 7/12 pitch means that for every 12 horizontal units, the roof rises 7 vertical units, creating a slope that is approximately 30 degrees."
+      },
+      {
+        "question": "What is a plumb cut?",
+        "answer": "A plumb cut is the angled cut made at the top of the rafters to fit against the ridge board, matching the roof's pitch for proper alignment and structural integrity."
+      },
+      {
+        "question": "Why is snow load not sized in this design?",
+        "answer": "Snow load sizing is not included in this design because it varies based on local climate conditions and building codes, which should be assessed separately."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "spanFt": 28,
+      "lengthFt": 28,
+      "pitchRise": 7,
+      "overhangFt": 1,
+      "ridgeIn": 1.5,
+      "style": "gable"
+    },
+    "comparison": {
+      "kind": "pitch",
+      "risePer12": [
+        7,
+        9
+      ]
+    },
+    "updatedAt": "2026-12-15T22:19:45.081Z"
+  },
+  {
+    "calculator": "concrete-slab",
+    "calculatorSlug": "concrete-slab-rebar-calculator",
+    "cluster": "concrete-masonry",
+    "slug": "generated-20x16-slab-4-inch",
+    "h1": "20 by 16 ft slab at 4 inches",
+    "metaTitle": "Residential Slab Design Calculator - IRC R506 Compliant",
+    "metaDescription": "Calculate the requirements for a residential slab measuring 20 ft by 16 ft at 4 in thickness with #4 bars at 18 in spacing. Note: Soil design is excluded.",
+    "summary": "Calculate the requirements for a residential slab measuring 20 ft by 16 ft at 4 in thickness with #4 bars at 18 in spacing. Note: Soil design is excluded.",
+    "engineeringNotesHtml": "<p>This calculator helps you determine the specifications for a residential concrete slab measuring 20 ft by 16 ft with a thickness of 4 inches. The design incorporates #4 rebar spaced 18 inches apart, adhering to the guidelines set forth in the International Residential Code (IRC) R506.</p><p>Please note that soil design considerations are excluded from this calculation. It is essential to consult a qualified engineer for soil analysis and site-specific conditions.</p>",
+    "codeReference": "IRC R506",
+    "faqs": [
+      {
+        "question": "What is the purpose of using rebar in a concrete slab?",
+        "answer": "Rebar is used to reinforce concrete slabs, helping to prevent cracking and improve structural integrity."
+      },
+      {
+        "question": "What does IRC R506 cover?",
+        "answer": "IRC R506 provides guidelines for the design and construction of concrete slabs on grade, including specifications for thickness, reinforcement, and placement."
+      },
+      {
+        "question": "Why is soil design excluded from this calculation?",
+        "answer": "Soil design is a complex process that requires site-specific analysis, which is not included in this calculator. It is recommended to consult a qualified engineer for soil evaluations."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "lengthFt": 20,
+      "widthFt": 16,
+      "thicknessIn": 4,
+      "thickenedEdge": false,
+      "footingWidthIn": 12,
+      "footingDepthIn": 12,
+      "rebarSize": "4",
+      "spacingIn": 18,
+      "psi": 4000,
+      "waste": 0.1,
+      "readyMixPerYd3": 165,
+      "bag80Price": 6.75,
+      "bag60Price": 5.4
+    },
+    "comparison": {
+      "kind": "thickness",
+      "inches": [
+        4,
+        5,
+        6
+      ]
+    },
+    "updatedAt": "2026-12-15T22:19:51.993Z"
+  },
+  {
+    "calculator": "wire-size",
+    "calculatorSlug": "wire-size-voltage-drop-calculator",
+    "cluster": "electrical-solar",
+    "slug": "generated-100a-100ft-copper-voltage-drop",
+    "h1": "100 amp copper run at 100 feet",
+    "metaTitle": "Understanding 3% NEC Informational Note for 240V Copper Branch Circuits",
+    "metaDescription": "Learn about the 3% NEC informational note for 240V copper branch circuits at 100A over 100 ft. Understand derating exclusions and their implications for electrical installations.",
+    "summary": "Learn about the 3% NEC informational note for 240V copper branch circuits at 100A over 100 ft. Understand derating exclusions and their implications for electrical installations.",
+    "engineeringNotesHtml": "<p>The National Electrical Code (NEC) provides guidelines to ensure safe and efficient electrical installations. When designing a 240V copper branch or feeder circuit rated at 100A over a distance of 100 feet, it is important to consider voltage drop. The NEC includes an informational note stating that a voltage drop of 3% is a recommended limit for branch circuits to ensure proper operation of electrical equipment.</p><p>In this case, the 3% voltage drop is calculated based on the total circuit length and load. However, it's crucial to note that derating factors, which may apply to certain conditions (like temperature or conduit fill), do not apply to this voltage drop calculation. This means that the conductor size must be selected to maintain the voltage drop within the 3% limit without considering derating factors.</p>",
+    "codeReference": "Refer to the National Electrical Code (NEC) for guidelines on voltage drop and conductor sizing.",
+    "faqs": [
+      {
+        "question": "What is the significance of the 3% voltage drop limit?",
+        "answer": "The 3% voltage drop limit is recommended to ensure that electrical equipment operates efficiently and reliably. Excessive voltage drop can lead to performance issues and potential damage to devices."
+      },
+      {
+        "question": "Why is derating excluded from the voltage drop calculation?",
+        "answer": "Derating factors are typically applied to account for conditions like temperature or conduit fill, but the 3% voltage drop guideline is intended to ensure that voltage drop remains within acceptable limits without additional adjustments."
+      },
+      {
+        "question": "How do I calculate the voltage drop for my circuit?",
+        "answer": "To calculate voltage drop, you can use the formula: Voltage Drop (V) = 2 × Length (ft) × Current (A) × Resistance (Ω/ft). Ensure you select the appropriate resistance value for the conductor material."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "system": "1ph-240",
+      "material": "copper",
+      "amps": 100,
+      "distanceFt": 100,
+      "maxDropPct": 3,
+      "conduit": "EMT",
+      "continuous": true,
+      "loadLabel": "Branch circuit"
+    },
+    "comparison": {
+      "kind": "distance",
+      "feet": [
+        100,
+        125
+      ]
+    },
+    "updatedAt": "2026-12-15T22:19:54.122Z"
   }
 ]

@@ -6168,5 +6168,252 @@
       ]
     },
     "updatedAt": "2026-12-15T22:19:54.122Z"
+  },
+  {
+    "calculator": "concrete-slab",
+    "calculatorSlug": "concrete-slab-rebar-calculator",
+    "cluster": "concrete-masonry",
+    "slug": "generated-20x16-slab-5-inch",
+    "h1": "20 by 16 ft slab at 5 inches",
+    "metaTitle": "Residential Slab Design Calculator | IRC R506 Compliance",
+    "metaDescription": "Calculate the requirements for a residential slab measuring 20 ft by 16 ft at 5 in thickness with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards.",
+    "summary": "Calculate the requirements for a residential slab measuring 20 ft by 16 ft at 5 in thickness with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards.",
+    "engineeringNotesHtml": "<p>This calculator assists in determining the specifications for a residential concrete slab measuring 20 ft by 16 ft with a thickness of 5 inches. The design incorporates #4 rebar placed at 18-inch intervals to enhance structural integrity.</p><p>Please note that this tool does not include soil design considerations, which are critical for ensuring the slab's performance and stability. Always consult a qualified engineer for site-specific soil analysis and design requirements.</p>",
+    "codeReference": "IRC R506",
+    "faqs": [
+      {
+        "question": "What is the purpose of using #4 bars in the slab?",
+        "answer": "Using #4 bars helps to reinforce the concrete slab, providing added tensile strength and reducing the risk of cracking."
+      },
+      {
+        "question": "Why is soil design excluded from this calculation?",
+        "answer": "Soil design is excluded because it requires site-specific analysis to determine the bearing capacity and other factors that affect the slab's performance."
+      },
+      {
+        "question": "What does IRC R506 cover?",
+        "answer": "IRC R506 provides guidelines for the design and construction of concrete slabs on grade, ensuring they meet safety and performance standards."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "lengthFt": 20,
+      "widthFt": 16,
+      "thicknessIn": 5,
+      "thickenedEdge": false,
+      "footingWidthIn": 12,
+      "footingDepthIn": 12,
+      "rebarSize": "4",
+      "spacingIn": 18,
+      "psi": 4000,
+      "waste": 0.1,
+      "readyMixPerYd3": 165,
+      "bag80Price": 6.75,
+      "bag60Price": 5.4
+    },
+    "comparison": {
+      "kind": "thickness",
+      "inches": [
+        4,
+        5,
+        6
+      ]
+    },
+    "updatedAt": "2026-12-18T08:58:13.701Z"
+  },
+  {
+    "calculator": "wire-size",
+    "calculatorSlug": "wire-size-voltage-drop-calculator",
+    "cluster": "electrical-solar",
+    "slug": "generated-100a-150ft-copper-voltage-drop",
+    "h1": "100 amp copper run at 150 feet",
+    "metaTitle": "Understanding 240V Copper Branch Circuits: NEC 3% Rule Explained",
+    "metaDescription": "Learn about the NEC 3% rule for 240V copper branch circuits at 100A over 150 ft. Understand derating exclusions and ensure compliance in your electrical installations.",
+    "summary": "Learn about the NEC 3% rule for 240V copper branch circuits at 100A over 150 ft. Understand derating exclusions and ensure compliance in your electrical installations.",
+    "engineeringNotesHtml": "<p>The National Electrical Code (NEC) provides guidelines for the maximum allowable voltage drop in branch circuits to ensure efficient operation and safety. For a 240V copper branch circuit, the NEC suggests that voltage drop should not exceed 3% for feeders and branch circuits.</p><p>This means that for a 240V circuit, the maximum allowable voltage drop over a distance of 150 feet should be calculated to ensure it remains within this limit. However, it is important to note that derating factors are excluded from this calculation, meaning that the ampacity of the conductors should be based on their standard ratings without adjustments for temperature or other conditions.</p>",
+    "codeReference": "National Electrical Code (NEC) - Informational Note on Voltage Drop",
+    "faqs": [
+      {
+        "question": "What is the 3% rule in the NEC?",
+        "answer": "The 3% rule in the NEC refers to the recommendation that the voltage drop in branch circuits should not exceed 3% of the supply voltage to ensure efficient operation and minimize energy loss."
+      },
+      {
+        "question": "How is voltage drop calculated for a 240V circuit?",
+        "answer": "Voltage drop can be calculated using the formula: Voltage Drop (V) = (2 * Length of Circuit (ft) * Current (A) * Resistance of Conductor (Ω/ft)). For a 240V circuit, the total drop should not exceed 7.2V (3% of 240V)."
+      },
+      {
+        "question": "Why is derating excluded from the 3% voltage drop calculation?",
+        "answer": "Derating is excluded from the voltage drop calculation to ensure that the conductors are evaluated based on their standard ampacity ratings. This helps maintain consistency and safety in electrical installations."
+      },
+      {
+        "question": "What happens if the voltage drop exceeds 3%?",
+        "answer": "If the voltage drop exceeds 3%, it can lead to inefficient operation of electrical devices, potential overheating, and increased energy costs. It may also necessitate the use of larger conductors to comply with NEC guidelines."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "system": "1ph-240",
+      "material": "copper",
+      "amps": 100,
+      "distanceFt": 150,
+      "maxDropPct": 3,
+      "conduit": "EMT",
+      "continuous": true,
+      "loadLabel": "Branch circuit"
+    },
+    "comparison": {
+      "kind": "distance",
+      "feet": [
+        150,
+        175
+      ]
+    },
+    "updatedAt": "2026-12-18T08:58:15.826Z"
+  },
+  {
+    "calculator": "roof-pitch",
+    "calculatorSlug": "roof-pitch-rafter-calculator",
+    "cluster": "framing-roofing",
+    "slug": "generated-8-12-gable-28ft-span",
+    "h1": "8/12 gable rafter on a 28 ft span",
+    "metaTitle": "Understanding Gable Roofs: 8/12 Pitch on a 28 ft Span",
+    "metaDescription": "Learn about gable roofs, including the 8/12 pitch, plumb cuts, and the importance of snow load considerations in your construction projects.",
+    "summary": "Learn about gable roofs, including the 8/12 pitch, plumb cuts, and the importance of snow load considerations in your construction projects.",
+    "engineeringNotesHtml": "<p>A gable roof with an 8/12 pitch means that for every 12 horizontal units, the roof rises 8 vertical units. This ratio is crucial for determining the roof's slope and overall design. The multiplier used in calculations helps convert the horizontal span into vertical rise, which is essential for accurate framing and structural integrity.</p><p>The plumb cut refers to the angle cut at the top of the rafters, which allows them to fit snugly against the ridge board. Properly executed plumb cuts are vital for ensuring that the roof structure is stable and can effectively shed water and snow.</p>",
+    "codeReference": "Consult local building codes for specific requirements regarding roof design, including snow load considerations. Snow load is typically based on geographic location and should be accounted for in the overall structural design.",
+    "faqs": [
+      {
+        "question": "What does an 8/12 pitch mean?",
+        "answer": "An 8/12 pitch means that for every 12 horizontal units, the roof rises 8 vertical units, resulting in a slope of approximately 33.7 degrees."
+      },
+      {
+        "question": "What is a plumb cut?",
+        "answer": "A plumb cut is the angle cut at the top of a rafter that allows it to fit against the ridge board, ensuring a secure and stable roof structure."
+      },
+      {
+        "question": "Why is snow load important in roof design?",
+        "answer": "Snow load is crucial as it affects the structural integrity of the roof. It varies by location and must be considered to prevent roof failure during heavy snow events."
+      },
+      {
+        "question": "How do I calculate the multiplier for a gable roof?",
+        "answer": "The multiplier is calculated by taking the rise over run ratio. For an 8/12 pitch, the multiplier is 8/12 or 0.67, which can be used in various calculations related to framing and materials."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "spanFt": 28,
+      "lengthFt": 28,
+      "pitchRise": 8,
+      "overhangFt": 1,
+      "ridgeIn": 1.5,
+      "style": "gable"
+    },
+    "comparison": {
+      "kind": "pitch",
+      "risePer12": [
+        8,
+        10
+      ]
+    },
+    "updatedAt": "2026-12-18T08:58:22.182Z"
+  },
+  {
+    "calculator": "concrete-slab",
+    "calculatorSlug": "concrete-slab-rebar-calculator",
+    "cluster": "concrete-masonry",
+    "slug": "generated-20x16-slab-6-inch",
+    "h1": "20 by 16 ft slab at 6 inches",
+    "metaTitle": "Residential Slab Design Calculator - IRC R506 Compliant",
+    "metaDescription": "Calculate the requirements for a 20 ft by 16 ft residential slab with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards while excluding soil design considerations.",
+    "summary": "Calculate the requirements for a 20 ft by 16 ft residential slab with #4 bars at 18 in spacing. Ensure compliance with IRC R506 standards while excluding soil design considerations.",
+    "engineeringNotesHtml": "<p>This calculator assists in determining the specifications for a residential slab measuring 20 ft by 16 ft with a thickness of 6 inches. The use of #4 rebar at 18-inch spacing is compliant with IRC R506 guidelines for reinforced concrete slabs.</p><p>Please note that soil design is not included in this calculation and should be assessed separately by a qualified professional.</p>",
+    "codeReference": "IRC R506 - Concrete Floors on Ground",
+    "faqs": [
+      {
+        "question": "What is the purpose of using #4 bars in the slab?",
+        "answer": "Using #4 bars provides reinforcement to the concrete slab, helping to control cracking and improve structural integrity."
+      },
+      {
+        "question": "Why is soil design excluded from this calculation?",
+        "answer": "Soil design is a critical aspect that requires site-specific analysis and should be performed by a qualified engineer to ensure proper load-bearing capacity."
+      },
+      {
+        "question": "What are the dimensions of the slab being calculated?",
+        "answer": "The slab dimensions are 20 feet by 16 feet with a thickness of 6 inches."
+      },
+      {
+        "question": "What does IRC R506 cover?",
+        "answer": "IRC R506 provides guidelines for the design and construction of concrete floors on the ground, including reinforcement requirements and placement."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "lengthFt": 20,
+      "widthFt": 16,
+      "thicknessIn": 6,
+      "thickenedEdge": true,
+      "footingWidthIn": 12,
+      "footingDepthIn": 12,
+      "rebarSize": "4",
+      "spacingIn": 18,
+      "psi": 4000,
+      "waste": 0.1,
+      "readyMixPerYd3": 165,
+      "bag80Price": 6.75,
+      "bag60Price": 5.4
+    },
+    "comparison": {
+      "kind": "thickness",
+      "inches": [
+        4,
+        5,
+        6
+      ]
+    },
+    "updatedAt": "2026-12-18T08:58:28.664Z"
+  },
+  {
+    "calculator": "wire-size",
+    "calculatorSlug": "wire-size-voltage-drop-calculator",
+    "cluster": "electrical-solar",
+    "slug": "generated-15a-30ft-feeder-voltage-drop",
+    "h1": "15 amp feeder at 30 feet",
+    "metaTitle": "15 A Run at 30 ft: Understanding 3% and 5% Voltage Drop",
+    "metaDescription": "Explore the implications of a 15 A run at 30 ft, including 3% and 5% voltage drop guidelines. Learn about temperature derating exclusions and ensure compliance with electrical codes.",
+    "summary": "Explore the implications of a 15 A run at 30 ft, including 3% and 5% voltage drop guidelines. Learn about temperature derating exclusions and ensure compliance with electrical codes.",
+    "engineeringNotesHtml": "<p>When planning a 15 A electrical run over a distance of 30 ft, it is essential to consider voltage drop to maintain efficiency and safety. A voltage drop of 3% is generally acceptable for branch circuits, while a 5% drop may be permissible for longer runs or less critical applications.</p><p>Note that temperature derating factors are not included in this calculation, which may affect the overall performance of the electrical system under varying environmental conditions.</p>",
+    "codeReference": "Refer to the National Electrical Code (NEC) for guidelines on voltage drop and conductor sizing.",
+    "faqs": [
+      {
+        "question": "What is the significance of the 3% and 5% voltage drop guidelines?",
+        "answer": "The 3% voltage drop guideline is recommended for branch circuits to ensure efficient operation, while the 5% guideline can be used for longer runs or less critical applications to minimize energy loss."
+      },
+      {
+        "question": "Why is temperature derating excluded from this calculation?",
+        "answer": "Temperature derating is excluded to simplify the voltage drop analysis; however, it is important to consider in real-world applications as it can affect conductor performance."
+      },
+      {
+        "question": "How can I calculate the voltage drop for my specific application?",
+        "answer": "You can calculate voltage drop using the formula: Voltage Drop (V) = (2 x Length of Run x Current x Resistance of Conductor) / 1000. Ensure to use the appropriate resistance values for the conductor material."
+      }
+    ],
+    "formulaVersion": "SSC-2026.1",
+    "defaultInputs": {
+      "system": "1ph-240",
+      "material": "copper",
+      "amps": 15,
+      "distanceFt": 30,
+      "maxDropPct": 3,
+      "conduit": "PVC",
+      "continuous": false,
+      "loadLabel": "Feeder"
+    },
+    "comparison": {
+      "kind": "distance",
+      "feet": [
+        30,
+        60
+      ]
+    },
+    "updatedAt": "2026-12-18T08:58:29.867Z"
   }
 ]
